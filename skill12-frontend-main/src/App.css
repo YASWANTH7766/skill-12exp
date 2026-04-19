@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  margin-top: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Form */
+form input {
+  margin: 10px;
+  padding: 10px;
+  width: 25%;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  padding: 10px 20px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #5a67d8;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #667eea;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Buttons */
+.btn {
+  padding: 5px 10px;
+  border: none;
+  margin: 2px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit {
+  background: #38a169;
+  color: white;
+}
+
+.delete {
+  background: #e53e3e;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
